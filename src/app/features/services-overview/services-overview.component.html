@@ -1,0 +1,67 @@
+@if (overviewData(); as data) {
+  <app-page-hero
+    [breadcrumbs]="data.hero.breadcrumbs"
+    [headline]="data.hero.headline"
+    [description]="data.hero.description"
+    [imageSrc]="data.hero.image.src"
+    [imageAlt]="data.hero.image.alt"
+    imageAspect="16/9" />
+
+  <!-- Filter Bar -->
+  <section class="bg-surface border-b border-outline-subtle py-4 px-6">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4">
+      <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter Services">
+        @for (option of data.filterBar.options; track option.id) {
+          <button
+            type="button"
+            role="tab"
+            [attr.aria-selected]="activeFilter() === option.id"
+            (click)="setFilter(option.id)"
+            [class]="
+              activeFilter() === option.id
+                ? 'px-4 py-2 rounded bg-deep-navy text-pure-white font-label text-label-md transition-colors'
+                : 'px-4 py-2 rounded border border-outline-subtle bg-surface-subtle text-on-surface-muted font-label text-label-md hover:text-deep-navy transition-colors'
+            ">
+            {{ option.label }}
+          </button>
+        }
+      </div>
+      <span class="font-mono text-mono-sm text-on-surface-muted">
+        {{ data.filterBar.helperText }}
+      </span>
+    </div>
+  </section>
+
+  <!-- Service Groups -->
+  @for (group of visibleGroups(); track group.id) {
+    <section
+      class="animate-surface-enter py-14 px-6 border-b border-outline-subtle"
+      [class]="group.cardSurface === 'subtle' ? 'bg-surface' : 'bg-surface-subtle'">
+      <div class="max-w-7xl mx-auto flex flex-col gap-6">
+        <div class="flex items-end justify-between border-b border-outline-subtle pb-4">
+          <div>
+            <span
+              class="font-label text-label-md uppercase tracking-wider"
+              [class]="group.eyebrowAccent === 'gold' ? 'text-gold-text' : 'text-royal-blue'">
+              {{ group.eyebrow }}
+            </span>
+            <h2 class="font-headline text-headline-md text-deep-navy">{{ group.title }}</h2>
+          </div>
+          <span class="font-mono text-mono-sm text-on-surface-muted">{{ group.countLabel }}</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          @for (service of group.services; track service.title) {
+            <div [class.md:col-span-3]="service.fullWidth">
+              <app-service-card
+                [service]="service"
+                [surface]="group.cardSurface"
+                [topBorderAccent]="group.defaultTopAccent"
+                titleTone="navy" />
+            </div>
+          }
+        </div>
+      </div>
+    </section>
+  }
+}

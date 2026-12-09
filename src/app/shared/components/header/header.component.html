@@ -1,0 +1,130 @@
+<header class="bg-deep-navy text-on-surface-dark border-b border-royal-blue/40 relative">
+  <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-6">
+    <a [routerLink]="data().brand.homeRoute" class="flex items-center gap-3 shrink-0" (click)="closeAllMenus()">
+      <div
+        class="w-10 h-10 rounded border border-muted-gold bg-deep-navy flex items-center justify-center font-headline text-title-md text-muted-gold">
+        {{ data().brand.monogram }}
+      </div>
+      <div class="flex flex-col">
+        <span class="font-headline text-title-md text-pure-white">{{ data().brand.firmName }}</span>
+        <span class="text-label-md text-on-surface-dark-muted">{{ data().brand.subtitle }}</span>
+      </div>
+    </a>
+
+    <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7 text-label-lg">
+      @for (item of data().navItems; track item.label) {
+        @if (item.hasMegaMenu) {
+          <div class="inline-flex items-center gap-1">
+            <a
+              [routerLink]="item.route || '/services'"
+              routerLinkActive="text-pure-white font-semibold border-b-2 border-muted-gold pb-1"
+              class="text-on-surface-dark-muted hover:text-pure-white transition-colors"
+              (click)="closeMegaMenu()">
+              {{ item.label }}
+            </a>
+            <button
+              id="mega-menu-toggle"
+              type="button"
+              [attr.aria-expanded]="megaMenuOpen()"
+              aria-controls="mega-menu-panel"
+              aria-label="Toggle Services Menu"
+              (click)="toggleMegaMenu()"
+              class="inline-flex items-center text-on-surface-dark-muted hover:text-pure-white transition-colors">
+              <span
+                class="material-symbols-outlined text-[18px] transition-transform duration-state-change"
+                [class.rotate-180]="megaMenuOpen()"
+                aria-hidden="true">
+                expand_more
+              </span>
+            </button>
+          </div>
+        } @else {
+          <a
+            [routerLink]="item.route || '/'"
+            [fragment]="item.fragment"
+            routerLinkActive="text-pure-white border-b-2 border-muted-gold pb-1"
+            [routerLinkActiveOptions]="{ exact: !item.fragment }"
+            (click)="closeMegaMenu()"
+            class="text-on-surface-dark-muted hover:text-pure-white transition-colors">
+            {{ item.label }}
+          </a>
+        }
+      }
+    </nav>
+
+    <div class="flex items-center gap-3">
+      <div class="hidden sm:block">
+        <app-action-button
+          [label]="data().cta.label"
+          [href]="data().cta.href"
+          [variant]="data().cta.variant"
+          size="md" />
+      </div>
+
+      <button
+        type="button"
+        class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-royal-blue/60 text-pure-white hover:bg-royal-blue/30 transition-colors"
+        [attr.aria-expanded]="mobileMenuOpen()"
+        aria-label="Toggle navigation menu"
+        (click)="toggleMobileMenu()">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">
+          {{ mobileMenuOpen() ? 'close' : 'menu' }}
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mega Menu Dropdown -->
+  @if (megaMenuOpen()) {
+    <div
+      id="mega-menu-panel"
+      class="animate-surface-enter absolute left-0 right-0 top-full bg-surface text-on-surface border-b border-outline-subtle shadow-xl z-40 px-6 py-8">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+        @for (column of data().megaMenuColumns; track column.title) {
+          <div>
+            <h3
+              class="font-headline text-title-lg mb-3 border-b border-outline-subtle pb-2"
+              [class]="column.accent === 'navy' ? 'text-deep-navy' : 'text-royal-blue'">
+              {{ column.title }}
+            </h3>
+            <ul class="grid grid-cols-2 gap-2.5 text-body-sm text-on-surface-muted">
+              @for (link of column.items; track link.label) {
+                <li [class.col-span-2]="link.fullWidth">
+                  <a
+                    [routerLink]="link.route"
+                    [queryParams]="link.queryParams"
+                    class="hover:text-royal-blue transition-colors"
+                    (click)="closeMegaMenu()">
+                    {{ link.label }}
+                  </a>
+                </li>
+              }
+            </ul>
+          </div>
+        }
+      </div>
+    </div>
+  }
+
+  <!-- Mobile Navigation Drawer -->
+  @if (mobileMenuOpen()) {
+    <div class="animate-surface-enter lg:hidden bg-deep-navy border-t border-royal-blue/40 px-6 py-4 flex flex-col gap-3">
+      @for (item of data().navItems; track item.label) {
+        <a
+          [routerLink]="item.route || '/'"
+          [fragment]="item.fragment"
+          (click)="closeAllMenus()"
+          class="py-2 text-label-lg text-on-surface-dark-muted hover:text-pure-white border-b border-royal-blue/20">
+          {{ item.label }}
+        </a>
+      }
+      <div class="pt-2">
+        <app-action-button
+          [label]="data().cta.label"
+          [href]="data().cta.href"
+          [variant]="data().cta.variant"
+          size="md" />
+      </div>
+    </div>
+  }
+</header>

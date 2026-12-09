@@ -1,0 +1,90 @@
+@if (detailData(); as data) {
+  @for (detail of [data]; track detail.slug) {
+    <div class="animate-surface-enter">
+      <app-page-hero
+        [breadcrumbs]="detail.hero.breadcrumbs"
+        [eyebrow]="detail.hero.eyebrow"
+        [headline]="detail.hero.title"
+        [description]="detail.hero.description"
+        [imageSrc]="detail.hero.image.src"
+        [imageAlt]="detail.hero.image.alt" />
+
+  <!-- Main 8/4 Content + Sticky Enquiry CTA -->
+  <section class="bg-surface-subtle py-14 px-6">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-8 flex flex-col gap-8">
+        <app-content-panel [title]="data.scopeTitle">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-body-sm">
+            @for (item of data.scopeItems; track item.title) {
+              <div class="p-4 rounded bg-surface-subtle border border-outline-subtle">
+                <div class="font-semibold text-deep-navy">{{ item.title }}</div>
+                <p class="text-on-surface-muted mt-1">{{ item.description }}</p>
+              </div>
+            }
+          </div>
+        </app-content-panel>
+
+        <app-content-panel [title]="data.audienceTitle">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-body-sm">
+            @for (item of data.audienceItems; track item.title) {
+              <div
+                class="p-4 rounded bg-surface-subtle border-t-2"
+                [class]="audienceBorderClass(item.accent)">
+                <div class="font-semibold text-deep-navy">{{ item.title }}</div>
+                <p class="text-on-surface-muted mt-1">{{ item.description }}</p>
+              </div>
+            }
+          </div>
+        </app-content-panel>
+
+        <app-content-panel [title]="data.processAndDeliverables.title">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="flex flex-col gap-2">
+              <span class="font-label text-label-md uppercase text-gold-text">
+                {{ data.processAndDeliverables.processLabel }}
+              </span>
+              <ol class="list-decimal list-inside text-body-sm text-on-surface-muted flex flex-col gap-2">
+                @for (step of data.processAndDeliverables.processSteps; track step) {
+                  <li>{{ step }}</li>
+                }
+              </ol>
+            </div>
+            <div class="flex flex-col gap-2">
+              <span class="font-label text-label-md uppercase text-royal-blue">
+                {{ data.processAndDeliverables.deliverablesLabel }}
+              </span>
+              <ul class="list-disc list-inside text-body-sm text-on-surface-muted flex flex-col gap-2">
+                @for (deliverable of data.processAndDeliverables.deliverables; track deliverable) {
+                  <li>{{ deliverable }}</li>
+                }
+              </ul>
+            </div>
+          </div>
+        </app-content-panel>
+
+        <app-content-panel [title]="data.faqTitle">
+          <app-faq-accordion [items]="data.faqs" />
+        </app-content-panel>
+
+        <div class="flex flex-col gap-4">
+          <h2 class="font-headline text-headline-md text-deep-navy">{{ data.relatedTitle }}</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            @for (related of data.relatedServices; track related.label) {
+              <a
+                [routerLink]="related.route"
+                class="p-5 rounded-md bg-surface border border-outline-subtle hover:border-royal-blue hover:-translate-y-0.5 hover:shadow-sm font-title text-title-md text-deep-navy transition-all duration-state-change ease-out">
+                {{ related.label }}
+              </a>
+            }
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-4 lg:sticky lg:top-24">
+        <app-enquiry-form-card [config]="data.enquiry" />
+      </div>
+    </div>
+  </section>
+    </div>
+  }
+}

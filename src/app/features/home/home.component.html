@@ -1,0 +1,139 @@
+@if (siteData(); as data) {
+  <app-page-hero
+    [eyebrow]="data.hero.eyebrow"
+    [headline]="data.hero.headline"
+    [description]="data.hero.description"
+    [actions]="data.hero.actions"
+    [imageSrc]="data.hero.image.src"
+    [imageAlt]="data.hero.image.alt"
+    spacing="home" />
+
+  <app-trust-strip [indicators]="data.trustIndicators" />
+
+  <!-- Dual Journey Cards -->
+  <section id="journeys" class="bg-surface-subtle py-16 px-6 border-b border-outline-subtle">
+    <div class="max-w-7xl mx-auto flex flex-col gap-10">
+      <div class="max-w-2xl">
+        <app-section-header
+          [eyebrow]="data.clientPathways.heading.eyebrow"
+          [title]="data.clientPathways.heading.title" />
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+        @for (track of data.clientPathways.tracks; track track.title) {
+          <app-journey-card [track]="track" />
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Services Overview -->
+  <section id="services" class="bg-surface py-16 px-6 border-b border-outline-subtle">
+    <div class="max-w-7xl mx-auto flex flex-col gap-8">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <app-section-header
+          [eyebrow]="data.coreServices.heading.eyebrow"
+          [title]="data.coreServices.heading.title" />
+        <div class="flex gap-2" role="tablist">
+          @for (category of data.coreServices.categories; track category.id; let i = $index) {
+            <button
+              type="button"
+              role="tab"
+              [attr.aria-selected]="activeCategoryIndex() === i"
+              [attr.aria-controls]="category.id"
+              (click)="selectCategory(i)"
+              [class]="
+                activeCategoryIndex() === i
+                  ? 'px-4 py-2 rounded bg-deep-navy text-pure-white font-label text-label-md transition-colors'
+                  : 'px-4 py-2 rounded border border-outline-subtle bg-surface-subtle text-on-surface-muted font-label text-label-md hover:text-deep-navy transition-colors'
+              ">
+              {{ category.label }}
+            </button>
+          }
+        </div>
+      </div>
+
+      @for (category of data.coreServices.categories; track category.id; let i = $index) {
+        @if (activeCategoryIndex() === i) {
+          <div [id]="category.id" role="tabpanel" class="animate-surface-enter grid grid-cols-1 md:grid-cols-3 gap-6">
+            @for (service of category.services; track service.title) {
+              <app-service-card [service]="service" [accent]="category.accent" />
+            }
+          </div>
+        }
+      }
+    </div>
+  </section>
+
+  <!-- About & Why Choose Us -->
+  <section id="about" class="bg-surface-subtle py-16 px-6 border-b border-outline-subtle">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-6">
+        <app-section-header
+          [eyebrow]="data.about.heading.eyebrow"
+          [title]="data.about.heading.title"
+          [description]="data.about.heading.description" />
+      </div>
+      <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        @for (pillar of data.about.pillars; track pillar.title) {
+          <div class="bg-surface border border-outline-subtle rounded-md p-5">
+            <h3 class="font-headline text-title-md text-deep-navy mb-1">{{ pillar.title }}</h3>
+            <p class="text-body-sm text-on-surface-muted">{{ pillar.description }}</p>
+          </div>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Industries & Approach -->
+  <section id="industries" class="bg-surface py-16 px-6 border-b border-outline-subtle">
+    <div class="max-w-7xl mx-auto flex flex-col gap-14">
+      <div class="flex flex-col gap-6">
+        <app-section-header [title]="data.industriesAndApproach.industriesTitle" />
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          @for (industry of data.industriesAndApproach.industries; track industry) {
+            <div class="p-5 rounded-md bg-surface-subtle border border-outline-subtle font-title text-title-md text-deep-navy">
+              {{ industry }}
+            </div>
+          }
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-6">
+        <app-section-header [title]="data.industriesAndApproach.approachTitle" />
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+          @for (step of data.industriesAndApproach.approachSteps; track step.stepNumber) {
+            <app-step-card [step]="step" />
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials & Insights -->
+  <section id="insights" class="bg-surface-subtle py-16 px-6">
+    <div class="max-w-7xl mx-auto flex flex-col gap-14">
+      <div class="flex flex-col gap-6">
+        <app-section-header [title]="data.testimonialsAndInsights.testimonialsTitle" />
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          @for (testimonial of data.testimonialsAndInsights.testimonials; track testimonial.author) {
+            <app-testimonial-card [testimonial]="testimonial" />
+          }
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-6">
+        <app-section-header [title]="data.testimonialsAndInsights.insightsTitle" />
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          @for (insight of data.testimonialsAndInsights.insights; track insight.title) {
+            <article class="bg-surface border border-outline-subtle rounded-md p-6">
+              <span class="font-mono text-mono-sm text-royal-blue">{{ insight.categoryDate }}</span>
+              <h3 class="font-headline text-title-md text-deep-navy mt-2">{{ insight.title }}</h3>
+            </article>
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <app-cta-banner [data]="data.contactCta" />
+}
