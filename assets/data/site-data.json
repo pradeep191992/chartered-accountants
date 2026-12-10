@@ -128,7 +128,7 @@
       }
     ],
     "image": {
-      "src": "/assets/images/hero-boardroom.jpg",
+      "src": "assets/images/hero-boardroom.jpg",
       "alt": "Modern executive financial advisory boardroom"
     }
   },
