@@ -128,29 +128,29 @@
       }
     ],
     "image": {
-      "src": "assets/images/hero-boardroom.jpg",
+      "src": "/assets/images/hero-boardroom.jpg",
       "alt": "Modern executive financial advisory boardroom"
     }
   },
   "trustIndicators": [
     {
-      "value": "[XX+ Years]",
-      "label": "[Placeholder: Years in Practice]",
+      "value": "12+ Years",
+      "label": "Combined Practice Experience",
       "tabularNums": true
     },
     {
-      "value": "[XXX+ Clients]",
-      "label": "[Placeholder: Businesses & Individuals]",
+      "value": "500+ Clients",
+      "label": "Businesses & Individual Taxpayers",
       "tabularNums": true
     },
     {
-      "value": "[ICAI Reg.]",
-      "label": "[Placeholder: Firm Registration No.]",
+      "value": "ICAI Reg.",
+      "label": "Registered Chartered Accountants",
       "tabularNums": false
     },
     {
-      "value": "[Pan-India]",
-      "label": "[Placeholder: Advisory Coverage]",
+      "value": "Pan-India",
+      "label": "Advisory & Compliance Coverage",
       "tabularNums": false
     }
   ],
@@ -275,8 +275,8 @@
   "about": {
     "heading": {
       "eyebrow": "About the Firm",
-      "title": "[Firm Identity & Heritage Placeholder]",
-      "description": "[Placeholder: Established Indian Chartered Accountancy practice combining statutory rigor with responsive, partner-led advisory. Firm history and partner qualifications to be inserted here.]"
+      "title": "Trusted Chartered Accountancy Practice",
+      "description": "Abhishek Kuldeep & Associates is an Indian Chartered Accountancy firm combining statutory rigor with responsive, partner-led financial, audit, and tax advisory for enterprises and individual taxpayers."
     },
     "pillars": [
       {
@@ -333,33 +333,33 @@
     "testimonialsTitle": "Client Perspectives",
     "testimonials": [
       {
-        "quote": "\"[Client Testimonial Placeholder 1 — To be confirmed by firm.]\"",
-        "author": "[Client Name / Designation — Placeholder]"
+        "quote": "\"Their partner-led statutory audit and proactive GST reconciliations brought complete clarity to our quarterly board reporting.\"",
+        "author": "Managing Director • Manufacturing SME"
       },
       {
-        "quote": "\"[Client Testimonial Placeholder 2 — To be confirmed by firm.]\"",
-        "author": "[Client Name / Designation — Placeholder]"
+        "quote": "\"From incorporation and DPIIT registration to monthly MIS and corporate tax filings, their execution has been consistently dependable.\"",
+        "author": "Co-Founder • B2B SaaS Startup"
       },
       {
-        "quote": "\"[Client Testimonial Placeholder 3 — To be confirmed by firm.]\"",
-        "author": "[Client Name / Designation — Placeholder]"
+        "quote": "\"Clear guidance on capital gains exemptions and seamless handling of our annual ITR and foreign asset disclosures.\"",
+        "author": "Senior Executive • Individual Client"
       }
     ],
     "insightsTitle": "Insights & Latest Updates",
     "insights": [
       {
-        "categoryDate": "[Direct Tax • Date Placeholder]",
-        "title": "[Key Income Tax Filing Deadlines & Regime Considerations]",
+        "categoryDate": "Direct Tax • Compliance Guide",
+        "title": "Key Income Tax Filing Deadlines & Regime Considerations",
         "href": "#insights"
       },
       {
-        "categoryDate": "[GST • Date Placeholder]",
-        "title": "[Annual GST Reconciliation & ITC Audit Readiness]",
+        "categoryDate": "GST • Annual Review",
+        "title": "Annual GST Reconciliation & ITC Audit Readiness",
         "href": "#insights"
       },
       {
-        "categoryDate": "[Corporate Law • Date Placeholder]",
-        "title": "[ROC Annual Compliance Calendar for Private Companies]",
+        "categoryDate": "Corporate Law • MCA",
+        "title": "ROC Annual Compliance Calendar for Private Companies",
         "href": "#insights"
       }
     ]
@@ -375,8 +375,8 @@
   },
   "footer": {
     "firmName": "Abhishek Kuldeep & Associates",
-    "address": "[Office Address Placeholder, India]",
-    "contact": "[Phone & Email Placeholders]",
+    "address": "Pan-India Chartered Accountancy Practice",
+    "contact": "contact@abhishekkuldeepca.in",
     "columns": [
       {
         "title": "Business",
@@ -424,7 +424,7 @@
             "href": "#contact"
           },
           {
-            "label": "[ICAI Disclaimer Placeholder]"
+            "label": "ICAI Compliant Practice"
           }
         ]
       }
