@@ -1,0 +1,2045 @@
+{
+  "pageTitle": "Abhishek Kuldeep & Associates — Chartered Accountants",
+  "header": {
+    "brand": {
+      "monogram": "CA",
+      "firmName": "Abhishek Kuldeep & Associates",
+      "subtitle": "Chartered Accountants",
+      "homeRoute": "/"
+    },
+    "navItems": [
+      {
+        "label": "Home",
+        "route": "/"
+      },
+      {
+        "label": "About Us",
+        "route": "/",
+        "fragment": "about"
+      },
+      {
+        "label": "Services",
+        "route": "/services",
+        "hasMegaMenu": true
+      },
+      {
+        "label": "Industries",
+        "route": "/",
+        "fragment": "industries"
+      },
+      {
+        "label": "Insights",
+        "route": "/",
+        "fragment": "insights"
+      },
+      {
+        "label": "Contact",
+        "route": "/",
+        "fragment": "contact"
+      }
+    ],
+    "cta": {
+      "label": "Book a Consultation",
+      "href": "#contact",
+      "variant": "primary"
+    },
+    "megaMenuColumns": [
+      {
+        "title": "Business Services",
+        "accent": "navy",
+        "items": [
+          {
+            "label": "Startup Registration",
+            "route": "/services/startup-registration"
+          },
+          {
+            "label": "Company & LLP Compliance",
+            "route": "/services/company-llp-compliance"
+          },
+          {
+            "label": "Statutory & Internal Audit",
+            "route": "/services/statutory-and-internal-audit"
+          },
+          {
+            "label": "GST & Indirect Taxation",
+            "route": "/services/gst-and-indirect-taxation"
+          },
+          {
+            "label": "Corporate Taxation",
+            "route": "/services/corporate-taxation"
+          },
+          {
+            "label": "Accounting & Bookkeeping",
+            "route": "/services/accounting-and-bookkeeping"
+          },
+          {
+            "label": "Financial & Management Consultancy",
+            "route": "/services/financial-and-management-consultancy",
+            "fullWidth": true
+          }
+        ]
+      },
+      {
+        "title": "Individual Services",
+        "accent": "blue",
+        "items": [
+          {
+            "label": "Income Tax Return Filing",
+            "route": "/services/income-tax-return-filing"
+          },
+          {
+            "label": "Tax Planning",
+            "route": "/services/tax-planning"
+          },
+          {
+            "label": "TDS & Tax Compliance",
+            "route": "/services/tds-and-tax-compliance"
+          },
+          {
+            "label": "Financial Advisory",
+            "route": "/services/financial-advisory"
+          },
+          {
+            "label": "Tax Notices & Representation",
+            "route": "/services/tax-notices-and-representation"
+          },
+          {
+            "label": "Other Individual CA Services",
+            "route": "/services/other-individual-ca-services"
+          }
+        ]
+      }
+    ]
+  },
+  "hero": {
+    "eyebrow": "Chartered Accountancy & Corporate Advisory • India",
+    "headline": "Clarity in Finance. Confidence in Every Decision.",
+    "description": "Disciplined statutory audit, direct and indirect taxation, and strategic financial counsel for Indian enterprises and individual taxpayers.",
+    "actions": [
+      {
+        "label": "Book Consultation",
+        "href": "#contact",
+        "variant": "primary"
+      },
+      {
+        "label": "Explore Services",
+        "href": "#journeys",
+        "variant": "outline"
+      }
+    ],
+    "image": {
+      "src": "/assets/images/hero-boardroom.jpg",
+      "alt": "Modern executive financial advisory boardroom"
+    }
+  },
+  "trustIndicators": [
+    {
+      "value": "[XX+ Years]",
+      "label": "[Placeholder: Years in Practice]",
+      "tabularNums": true
+    },
+    {
+      "value": "[XXX+ Clients]",
+      "label": "[Placeholder: Businesses & Individuals]",
+      "tabularNums": true
+    },
+    {
+      "value": "[ICAI Reg.]",
+      "label": "[Placeholder: Firm Registration No.]",
+      "tabularNums": false
+    },
+    {
+      "value": "[Pan-India]",
+      "label": "[Placeholder: Advisory Coverage]",
+      "tabularNums": false
+    }
+  ],
+  "clientPathways": {
+    "heading": {
+      "eyebrow": "Client Pathways",
+      "title": "Two Dedicated Advisory Tracks"
+    },
+    "tracks": [
+      {
+        "badge": "For Businesses",
+        "icon": "domain",
+        "title": "Corporate & Startup Practice",
+        "description": "End-to-end incorporation, ROC compliance, statutory audit, GST advisory, and corporate taxation.",
+        "items": [
+          "Startup Registration",
+          "Company & LLP Compliance",
+          "Statutory & Internal Audit",
+          "GST & Indirect Taxation",
+          "Corporate Taxation",
+          "Accounting & Bookkeeping"
+        ],
+        "ctaLabel": "Explore Business Services",
+        "ctaRoute": "/services",
+        "ctaQueryParams": {
+          "category": "business"
+        },
+        "accent": "navy"
+      },
+      {
+        "badge": "For Individuals",
+        "icon": "person",
+        "title": "Personal Tax & Wealth Advisory",
+        "description": "Accurate ITR filing, proactive tax planning, TDS compliance, and tax notice representation.",
+        "items": [
+          "Income Tax Return Filing",
+          "Tax Planning",
+          "TDS & Tax Compliance",
+          "Financial Advisory",
+          "Tax Notices & Representation",
+          "Other Individual CA Services"
+        ],
+        "ctaLabel": "Explore Individual Services",
+        "ctaRoute": "/services",
+        "ctaQueryParams": {
+          "category": "individual"
+        },
+        "accent": "blue"
+      }
+    ]
+  },
+  "coreServices": {
+    "heading": {
+      "eyebrow": "Practice Areas",
+      "title": "Core Services Overview"
+    },
+    "categories": [
+      {
+        "id": "v1-biz",
+        "label": "Business (7)",
+        "accent": "navy",
+        "services": [
+          {
+            "title": "Statutory & Internal Audit",
+            "description": "Independent financial statement audits, internal control testing, and tax audit u/s 44AB."
+          },
+          {
+            "title": "GST & Indirect Taxation",
+            "description": "Monthly GSTR filings, ITC reconciliation, annual returns, and departmental representation."
+          },
+          {
+            "title": "Corporate Taxation",
+            "description": "Direct tax structuring, corporate ITR, MAT computation, and transfer pricing."
+          },
+          {
+            "title": "Startup & LLP Compliance",
+            "description": "Entity incorporation, DPIIT registration, and annual ROC secretarial filings."
+          },
+          {
+            "title": "Accounting & Bookkeeping",
+            "description": "Monthly ledger close, MIS reporting, and payroll statutory compliance."
+          },
+          {
+            "title": "Financial Consultancy",
+            "description": "Virtual CFO advisory, working capital planning, and business valuation."
+          }
+        ]
+      },
+      {
+        "id": "v1-ind",
+        "label": "Individual (6)",
+        "accent": "blue",
+        "services": [
+          {
+            "title": "Income Tax Return Filing",
+            "description": "ITR-1 to ITR-4 preparation, capital gains computation, and foreign asset schedules."
+          },
+          {
+            "title": "Tax Planning",
+            "description": "Old vs. New tax regime evaluation and capital gains exemption planning."
+          },
+          {
+            "title": "TDS & Tax Compliance",
+            "description": "Property purchase Form 26QB, NRI TDS certificates, and AIS/TIS reconciliation."
+          },
+          {
+            "title": "Financial Advisory",
+            "description": "Personal cash-flow structuring and long-term compliance readiness."
+          },
+          {
+            "title": "Tax Notices & Representation",
+            "description": "Structured responses to Section 143(1), 148, and faceless assessment notices."
+          },
+          {
+            "title": "Other Individual CA Services",
+            "description": "Form 15CA/15CB certifications, net worth certificates, and HUF structuring."
+          }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "heading": {
+      "eyebrow": "About the Firm",
+      "title": "[Firm Identity & Heritage Placeholder]",
+      "description": "[Placeholder: Established Indian Chartered Accountancy practice combining statutory rigor with responsive, partner-led advisory. Firm history and partner qualifications to be inserted here.]"
+    },
+    "pillars": [
+      {
+        "title": "Partner-Led Review",
+        "description": "Direct senior oversight on every audit and tax filing."
+      },
+      {
+        "title": "Deadline Discipline",
+        "description": "Proactive statutory calendars to eliminate last-minute penalties."
+      },
+      {
+        "title": "Clear Scope",
+        "description": "Transparent deliverables and structured communication."
+      },
+      {
+        "title": "Strict Confidentiality",
+        "description": "Ethical governance aligned with ICAI professional standards."
+      }
+    ]
+  },
+  "industriesAndApproach": {
+    "industriesTitle": "Industries We Serve",
+    "industries": [
+      "Technology & Startups",
+      "Manufacturing & Trade",
+      "Healthcare & Pharma",
+      "Real Estate & Infra"
+    ],
+    "approachTitle": "Our Professional Approach",
+    "approachSteps": [
+      {
+        "stepNumber": "01",
+        "title": "Consultation",
+        "description": "Assess entity structure and statutory priorities."
+      },
+      {
+        "stepNumber": "02",
+        "title": "Diagnostic",
+        "description": "Audit prior filings and define clear scope."
+      },
+      {
+        "stepNumber": "03",
+        "title": "Execution",
+        "description": "Timely filings with partner-level sign-off."
+      },
+      {
+        "stepNumber": "04",
+        "title": "Advisory",
+        "description": "Ongoing regulatory updates and tax planning."
+      }
+    ]
+  },
+  "testimonialsAndInsights": {
+    "testimonialsTitle": "Client Perspectives",
+    "testimonials": [
+      {
+        "quote": "\"[Client Testimonial Placeholder 1 — To be confirmed by firm.]\"",
+        "author": "[Client Name / Designation — Placeholder]"
+      },
+      {
+        "quote": "\"[Client Testimonial Placeholder 2 — To be confirmed by firm.]\"",
+        "author": "[Client Name / Designation — Placeholder]"
+      },
+      {
+        "quote": "\"[Client Testimonial Placeholder 3 — To be confirmed by firm.]\"",
+        "author": "[Client Name / Designation — Placeholder]"
+      }
+    ],
+    "insightsTitle": "Insights & Latest Updates",
+    "insights": [
+      {
+        "categoryDate": "[Direct Tax • Date Placeholder]",
+        "title": "[Key Income Tax Filing Deadlines & Regime Considerations]",
+        "href": "#insights"
+      },
+      {
+        "categoryDate": "[GST • Date Placeholder]",
+        "title": "[Annual GST Reconciliation & ITC Audit Readiness]",
+        "href": "#insights"
+      },
+      {
+        "categoryDate": "[Corporate Law • Date Placeholder]",
+        "title": "[ROC Annual Compliance Calendar for Private Companies]",
+        "href": "#insights"
+      }
+    ]
+  },
+  "contactCta": {
+    "title": "Schedule a Confidential Consultation",
+    "description": "Speak with our Chartered Accountants about your business compliance or personal tax filings.",
+    "cta": {
+      "label": "Book a Consultation",
+      "href": "#contact",
+      "variant": "primary"
+    }
+  },
+  "footer": {
+    "firmName": "Abhishek Kuldeep & Associates",
+    "address": "[Office Address Placeholder, India]",
+    "contact": "[Phone & Email Placeholders]",
+    "columns": [
+      {
+        "title": "Business",
+        "links": [
+          {
+            "label": "Startup Registration",
+            "href": "#services"
+          },
+          {
+            "label": "Statutory Audit",
+            "href": "#services"
+          },
+          {
+            "label": "GST & Corporate Tax",
+            "href": "#services"
+          }
+        ]
+      },
+      {
+        "title": "Individual",
+        "links": [
+          {
+            "label": "ITR Filing",
+            "href": "#services"
+          },
+          {
+            "label": "Tax Planning",
+            "href": "#services"
+          },
+          {
+            "label": "Tax Notices",
+            "href": "#services"
+          }
+        ]
+      },
+      {
+        "title": "Firm",
+        "links": [
+          {
+            "label": "About Us • Industries • Insights",
+            "href": "#about"
+          },
+          {
+            "label": "Contact Us",
+            "href": "#contact"
+          },
+          {
+            "label": "[ICAI Disclaimer Placeholder]"
+          }
+        ]
+      }
+    ]
+  },
+  "servicesOverview": {
+    "pageTitle": "Services Overview — Chartered Accountants",
+    "hero": {
+      "breadcrumbs": [
+        {
+          "label": "Home",
+          "route": "/"
+        },
+        {
+          "label": "Services Overview"
+        }
+      ],
+      "headline": "Advisory & Compliance Practice",
+      "description": "Structured Chartered Accountancy services designed separately for corporate entities and individual taxpayers across India.",
+      "image": {
+        "src": "/assets/images/hero-boardroom.jpg",
+        "alt": "Executive advisory boardroom"
+      }
+    },
+    "filterBar": {
+      "options": [
+        {
+          "id": "all",
+          "label": "All Services (13)"
+        },
+        {
+          "id": "business",
+          "label": "Business Services (7)"
+        },
+        {
+          "id": "individual",
+          "label": "Individual Services (6)"
+        }
+      ],
+      "helperText": "Select a service to view full scope & deliverables"
+    },
+    "groups": [
+      {
+        "id": "business",
+        "eyebrow": "Journey A • Enterprises",
+        "title": "Business Services",
+        "countLabel": "7 Practice Areas",
+        "eyebrowAccent": "gold",
+        "cardSurface": "white",
+        "defaultTopAccent": "navy",
+        "services": [
+          {
+            "title": "Startup Registration",
+            "description": "Entity structuring, MCA incorporation, DPIIT startup recognition, and initial tax registrations.",
+            "ctaLabel": "View Service Scope →",
+            "ctaRoute": "/services/startup-registration"
+          },
+          {
+            "title": "Company & LLP Compliance",
+            "description": "Annual ROC filings, statutory registers, board minutes, and secretarial governance.",
+            "ctaLabel": "View Service Scope →",
+            "ctaRoute": "/services/company-llp-compliance"
+          },
+          {
+            "title": "Statutory & Internal Audit",
+            "description": "Statutory financial audits, internal control testing, and tax audit u/s 44AB.",
+            "ctaLabel": "View Service Scope →",
+            "ctaRoute": "/services/statutory-and-internal-audit"
+          },
+          {
+            "title": "GST & Indirect Taxation",
+            "description": "GSTR-1/3B filings, ITC reconciliation, annual returns, and departmental representation.",
+            "ctaLabel": "View Service Scope →",
+            "ctaRoute": "/services/gst-and-indirect-taxation"
+          },
+          {
+            "title": "Corporate Taxation",
+            "description": "Corporate ITR, MAT computation, transfer pricing compliance, and assessments.",
+            "ctaLabel": "View Service Scope →",
+            "ctaRoute": "/services/corporate-taxation"
+          },
+          {
+            "title": "Accounting & Bookkeeping",
+            "description": "Monthly ledger close, MIS reporting, and payroll statutory compliance.",
+            "ctaLabel": "View Service Scope →",
+            "ctaRoute": "/services/accounting-and-bookkeeping"
+          },
+          {
+            "title": "Financial & Management Consultancy",
+            "description": "Virtual CFO advisory, working capital optimization, financial modeling, and transaction due diligence.",
+            "ctaLabel": "View Service Scope →",
+            "ctaRoute": "/services/financial-and-management-consultancy",
+            "topAccent": "gold",
+            "fullWidth": true
+          }
+        ]
+      },
+      {
+        "id": "individual",
+        "eyebrow": "Journey B • Personal Taxpayers",
+        "title": "Individual Services",
+        "countLabel": "6 Practice Areas",
+        "eyebrowAccent": "blue",
+        "cardSurface": "subtle",
+        "defaultTopAccent": "blue",
+        "services": [
+          {
+            "title": "Income Tax Return Filing",
+            "description": "ITR-1 to ITR-4 filing, capital gains computation, and foreign asset disclosures.",
+            "ctaLabel": "View Service Scope →",
+            "ctaRoute": "/services/income-tax-return-filing"
+          },
+          {
+            "title": "Tax Planning",
+            "description": "Old vs. New regime comparison and Section 54 capital gains exemption structuring.",
+            "ctaLabel": "View Service Scope →",
+            "ctaRoute": "/services/tax-planning"
+          },
+          {
+            "title": "TDS & Tax Compliance",
+            "description": "Property purchase Form 26QB, NRI TDS compliance, and AIS/TIS reconciliation.",
+            "ctaLabel": "View Service Scope →",
+            "ctaRoute": "/services/tds-and-tax-compliance"
+          },
+          {
+            "title": "Financial Advisory",
+            "description": "Personal cash-flow structuring and long-term statutory compliance planning.",
+            "ctaLabel": "View Service Scope →",
+            "ctaRoute": "/services/financial-advisory"
+          },
+          {
+            "title": "Tax Notices & Representation",
+            "description": "Structured responses to Section 143(1), 148, and faceless assessment notices.",
+            "ctaLabel": "View Service Scope →",
+            "ctaRoute": "/services/tax-notices-and-representation"
+          },
+          {
+            "title": "Other Individual CA Services",
+            "description": "Form 15CA/15CB certifications, net worth certificates, and HUF structuring.",
+            "ctaLabel": "View Service Scope →",
+            "ctaRoute": "/services/other-individual-ca-services"
+          }
+        ]
+      }
+    ]
+  },
+  "serviceDetails": {
+    "statutory-and-internal-audit": {
+      "slug": "statutory-and-internal-audit",
+      "pageTitle": "Statutory & Internal Audit — Chartered Accountants",
+      "hero": {
+        "breadcrumbs": [
+          {
+            "label": "Home",
+            "route": "/"
+          },
+          {
+            "label": "Business Services",
+            "route": "/services"
+          },
+          {
+            "label": "Statutory & Internal Audit"
+          }
+        ],
+        "eyebrow": "Business Assurance",
+        "title": "Statutory & Internal Audit",
+        "description": "Independent financial statement audits, internal control evaluations, and statutory tax audit engagements conducted under Indian accounting standards.",
+        "image": {
+          "src": "/assets/images/services/statutory-and-internal-audit.jpg",
+          "alt": "Executive audit review boardroom"
+        }
+      },
+      "scopeTitle": "Scope of Services",
+      "scopeItems": [
+        {
+          "title": "Statutory Audit (Companies Act)",
+          "description": "Independent audit of financial statements and CARO reporting."
+        },
+        {
+          "title": "Tax Audit u/s 44AB",
+          "description": "Form 3CA/3CB and Form 3CD verification and e-filing."
+        },
+        {
+          "title": "Internal Control Review",
+          "description": "Process walkthroughs, risk matrices, and leakage checks."
+        },
+        {
+          "title": "Stock & Concurrent Audit",
+          "description": "Inventory verification and periodic operational assurance."
+        }
+      ],
+      "audienceTitle": "Who Needs This Service",
+      "audienceItems": [
+        {
+          "title": "Private & Public Companies",
+          "description": "Mandatory annual statutory audit under the Companies Act, 2013.",
+          "accent": "navy"
+        },
+        {
+          "title": "LLPs & Partnerships",
+          "description": "Entities exceeding statutory turnover or contribution thresholds.",
+          "accent": "blue"
+        },
+        {
+          "title": "Growth-Stage SMEs",
+          "description": "Boards and investors requiring quarterly internal audit governance.",
+          "accent": "gold"
+        }
+      ],
+      "processAndDeliverables": {
+        "title": "Process & Deliverables",
+        "processLabel": "Engagement Process",
+        "processSteps": [
+          "Engagement letter & PBC document checklist",
+          "Substantive ledger testing & control walkthroughs",
+          "Draft observation review with management",
+          "Final audit report sign-off & statutory filing"
+        ],
+        "deliverablesLabel": "Key Deliverables",
+        "deliverables": [
+          "Independent Auditor's Report & Signed Financials",
+          "Form 3CD / Tax Audit Filing Acknowledgement",
+          "Management Letter with Control Recommendations"
+        ]
+      },
+      "faqTitle": "Frequently Asked Questions",
+      "faqs": [
+        {
+          "question": "When should statutory audit preparation begin?",
+          "answer": "We recommend initiating pre-close ledger reconciliations in March/April to meet AGM and MCA timelines smoothly.",
+          "defaultOpen": true
+        },
+        {
+          "question": "What records are required in the initial PBC checklist?",
+          "answer": "Trial balance, bank reconciliations, GST/TDS returns, fixed asset register, and board minutes.",
+          "defaultOpen": false
+        }
+      ],
+      "relatedTitle": "Related Business Services",
+      "relatedServices": [
+        {
+          "label": "Corporate Taxation →",
+          "route": "/services/corporate-taxation"
+        },
+        {
+          "label": "Company & LLP Compliance →",
+          "route": "/services/company-llp-compliance"
+        }
+      ],
+      "enquiry": {
+        "eyebrow": "Enquiry",
+        "title": "Request Audit Scope",
+        "description": "Share your entity type and financial year; our audit team will respond within one business day.",
+        "namePlaceholder": "Full Name",
+        "emailPlaceholder": "Work Email",
+        "requirementPlaceholder": "Entity type & audit requirement",
+        "submitLabel": "Book Audit Consultation",
+        "successMessage": "Thank you. Your audit scope enquiry has been recorded and our team will respond within one business day."
+      }
+    },
+    "startup-registration": {
+      "slug": "startup-registration",
+      "pageTitle": "Startup Registration — Chartered Accountants",
+      "hero": {
+        "breadcrumbs": [
+          {
+            "label": "Home",
+            "route": "/"
+          },
+          {
+            "label": "Business Services",
+            "route": "/services"
+          },
+          {
+            "label": "Startup Registration"
+          }
+        ],
+        "eyebrow": "Business Formation",
+        "title": "Startup Registration",
+        "description": "End-to-end entity structuring, MCA incorporation, DPIIT startup recognition, and initial statutory tax registrations for new ventures.",
+        "image": {
+          "src": "/assets/images/services/startup-registration.jpg",
+          "alt": "Startup Registration advisory boardroom"
+        }
+      },
+      "scopeTitle": "Scope of Services",
+      "scopeItems": [
+        {
+          "title": "Entity Structuring",
+          "description": "Advisory on Private Limited, LLP, OPC, or Partnership formation."
+        },
+        {
+          "title": "MCA Incorporation",
+          "description": "Name reservation, MOA/AOA drafting, and SPICe+ filing."
+        },
+        {
+          "title": "DPIIT Recognition",
+          "description": "Startup India registration and tax exemption eligibility setup."
+        },
+        {
+          "title": "Initial Registrations",
+          "description": "PAN, TAN, GST, MSME/Udyam, and Shops & Establishment setup."
+        }
+      ],
+      "audienceTitle": "Who Needs This Service",
+      "audienceItems": [
+        {
+          "title": "Early-Stage Founders",
+          "description": "Tech and consumer startups preparing for institutional fundraising.",
+          "accent": "navy"
+        },
+        {
+          "title": "Bootstrapped Ventures",
+          "description": "Solo founders and small teams formalizing business operations.",
+          "accent": "blue"
+        },
+        {
+          "title": "Foreign Subsidiaries",
+          "description": "Overseas companies establishing an Indian subsidiary.",
+          "accent": "gold"
+        }
+      ],
+      "processAndDeliverables": {
+        "title": "Process & Deliverables",
+        "processLabel": "Engagement Process",
+        "processSteps": [
+          "Founder & capital structure consultation",
+          "DSC, DIN & name reservation with MCA",
+          "Incorporation filing & Certificate of Incorporation",
+          "Bank account & statutory tax registration handover"
+        ],
+        "deliverablesLabel": "Key Deliverables",
+        "deliverables": [
+          "Certificate of Incorporation, PAN & TAN",
+          "Stamped MOA, AOA / LLP Agreement",
+          "DPIIT & GST Registration Certificates"
+        ]
+      },
+      "faqTitle": "Frequently Asked Questions",
+      "faqs": [
+        {
+          "question": "How long does Private Limited incorporation take?",
+          "answer": "Typically 7 to 12 working days subject to MCA name approval and document readiness.",
+          "defaultOpen": true
+        },
+        {
+          "question": "Should I register as a Private Limited or an LLP?",
+          "answer": "Private Limited is preferred if you plan to raise equity funding or issue ESOPs; LLP suits closely held professional or service businesses.",
+          "defaultOpen": false
+        }
+      ],
+      "relatedTitle": "Related Business Services",
+      "relatedServices": [
+        {
+          "label": "Company & LLP Compliance →",
+          "route": "/services/company-llp-compliance"
+        },
+        {
+          "label": "GST & Indirect Taxation →",
+          "route": "/services/gst-and-indirect-taxation"
+        }
+      ],
+      "enquiry": {
+        "eyebrow": "Enquiry",
+        "title": "Request Incorporation Scope",
+        "description": "Share your requirement and timeline; our team will respond within one business day.",
+        "namePlaceholder": "Full Name",
+        "emailPlaceholder": "Work Email",
+        "requirementPlaceholder": "Brief requirement details",
+        "submitLabel": "Book Startup Consultation",
+        "successMessage": "Thank you. Your enquiry has been recorded and our team will respond within one business day."
+      }
+    },
+    "company-llp-compliance": {
+      "slug": "company-llp-compliance",
+      "pageTitle": "Company & LLP Compliance — Chartered Accountants",
+      "hero": {
+        "breadcrumbs": [
+          {
+            "label": "Home",
+            "route": "/"
+          },
+          {
+            "label": "Business Services",
+            "route": "/services"
+          },
+          {
+            "label": "Company & LLP Compliance"
+          }
+        ],
+        "eyebrow": "Corporate Governance",
+        "title": "Company & LLP Compliance",
+        "description": "Annual ROC filings, statutory registers, board minutes, and secretarial compliance to keep your entity in good standing.",
+        "image": {
+          "src": "/assets/images/services/company-llp-compliance.jpg",
+          "alt": "Company & LLP Compliance advisory boardroom"
+        }
+      },
+      "scopeTitle": "Scope of Services",
+      "scopeItems": [
+        {
+          "title": "Annual ROC Filings",
+          "description": "AOC-4, MGT-7/7A, Form 8, and Form 11 timely statutory submissions."
+        },
+        {
+          "title": "Board & AGM Secretarial",
+          "description": "Drafting notices, agendas, board resolutions, and AGM minutes."
+        },
+        {
+          "title": "Director & Share Changes",
+          "description": "DIR-3 KYC, director appointments, share transfers, and capital increases."
+        },
+        {
+          "title": "Statutory Registers",
+          "description": "Maintenance of registers of members, charges, and related-party contracts."
+        }
+      ],
+      "audienceTitle": "Who Needs This Service",
+      "audienceItems": [
+        {
+          "title": "Private Limited Companies",
+          "description": "Active companies needing uninterrupted annual MCA compliance.",
+          "accent": "navy"
+        },
+        {
+          "title": "Registered LLPs",
+          "description": "LLPs requiring Form 8 and Form 11 filings regardless of turnover.",
+          "accent": "blue"
+        },
+        {
+          "title": "Funded Startups",
+          "description": "Investor-backed entities maintaining clean secretarial due diligence records.",
+          "accent": "gold"
+        }
+      ],
+      "processAndDeliverables": {
+        "title": "Process & Deliverables",
+        "processLabel": "Engagement Process",
+        "processSteps": [
+          "Annual compliance calendar & due-date mapping",
+          "Board meeting & AGM documentation drafting",
+          "Financials & annual return preparation",
+          "MCA portal filing & challan archiving"
+        ],
+        "deliverablesLabel": "Key Deliverables",
+        "deliverables": [
+          "Filed AOC-4, MGT-7 / Form 8 & Form 11 Acknowledgements",
+          "Updated Statutory Registers & Minute Books",
+          "Annual Compliance Health Report"
+        ]
+      },
+      "faqTitle": "Frequently Asked Questions",
+      "faqs": [
+        {
+          "question": "Are nil-turnover LLPs required to file annual ROC forms?",
+          "answer": "Yes, every registered LLP must file Form 11 and Form 8 annually even with zero revenue.",
+          "defaultOpen": true
+        },
+        {
+          "question": "What happens if AOC-4 or MGT-7 is delayed?",
+          "answer": "Late filings attract an additional fee of ₹100 per day per form with no upper cap.",
+          "defaultOpen": false
+        }
+      ],
+      "relatedTitle": "Related Business Services",
+      "relatedServices": [
+        {
+          "label": "Statutory & Internal Audit →",
+          "route": "/services/statutory-and-internal-audit"
+        },
+        {
+          "label": "Corporate Taxation →",
+          "route": "/services/corporate-taxation"
+        }
+      ],
+      "enquiry": {
+        "eyebrow": "Enquiry",
+        "title": "Request Compliance Retainer",
+        "description": "Share your requirement and timeline; our team will respond within one business day.",
+        "namePlaceholder": "Full Name",
+        "emailPlaceholder": "Work Email",
+        "requirementPlaceholder": "Brief requirement details",
+        "submitLabel": "Book Compliance Consultation",
+        "successMessage": "Thank you. Your enquiry has been recorded and our team will respond within one business day."
+      }
+    },
+    "gst-and-indirect-taxation": {
+      "slug": "gst-and-indirect-taxation",
+      "pageTitle": "GST & Indirect Taxation — Chartered Accountants",
+      "hero": {
+        "breadcrumbs": [
+          {
+            "label": "Home",
+            "route": "/"
+          },
+          {
+            "label": "Business Services",
+            "route": "/services"
+          },
+          {
+            "label": "GST & Indirect Taxation"
+          }
+        ],
+        "eyebrow": "Indirect Tax Advisory",
+        "title": "GST & Indirect Taxation",
+        "description": "Monthly GSTR filings, GSTR-2B ITC reconciliation, annual returns, LUTs, and GST departmental notice representation.",
+        "image": {
+          "src": "/assets/images/services/gst-and-indirect-taxation.jpg",
+          "alt": "GST & Indirect Taxation advisory boardroom"
+        }
+      },
+      "scopeTitle": "Scope of Services",
+      "scopeItems": [
+        {
+          "title": "Monthly & Quarterly Returns",
+          "description": "Accurate GSTR-1, GSTR-3B, and QRMP filings with zero late fees."
+        },
+        {
+          "title": "ITC Reconciliation",
+          "description": "Automated GSTR-2B vs. purchase register matching to protect credit."
+        },
+        {
+          "title": "Annual Return & Audit",
+          "description": "GSTR-9 and GSTR-9C preparation and turnover reconciliation."
+        },
+        {
+          "title": "Refunds & Notices",
+          "description": "Export LUTs, inverted duty refunds, and DRC-01/ASMT-10 replies."
+        }
+      ],
+      "audienceTitle": "Who Needs This Service",
+      "audienceItems": [
+        {
+          "title": "B2B & SaaS Exporters",
+          "description": "Businesses claiming zero-rated export benefits and LUTs.",
+          "accent": "navy"
+        },
+        {
+          "title": "Manufacturers & Traders",
+          "description": "Multi-state GSTINs managing high-volume e-invoicing and e-way bills.",
+          "accent": "blue"
+        },
+        {
+          "title": "D2C & E-Commerce",
+          "description": "Marketplace sellers reconciling TCS credits and state-wise returns.",
+          "accent": "gold"
+        }
+      ],
+      "processAndDeliverables": {
+        "title": "Process & Deliverables",
+        "processLabel": "Engagement Process",
+        "processSteps": [
+          "Sales, purchase & e-invoice data ingestion",
+          "GSTR-2B ITC eligibility & vendor compliance check",
+          "Tax liability computation & challan confirmation",
+          "Portal filing & annual reconciliation"
+        ],
+        "deliverablesLabel": "Key Deliverables",
+        "deliverables": [
+          "Filed GSTR-1, GSTR-3B & GSTR-9/9C Acknowledgements",
+          "Monthly ITC Mismatch & Vendor Follow-up Report",
+          "GST Notice Reply Submissions (where applicable)"
+        ]
+      },
+      "faqTitle": "Frequently Asked Questions",
+      "faqs": [
+        {
+          "question": "How do you prevent ITC disallowances?",
+          "answer": "We reconcile your purchase register against GSTR-2B every month before filing GSTR-3B and flag non-compliant vendors early.",
+          "defaultOpen": true
+        },
+        {
+          "question": "Do you handle multi-state GST registrations?",
+          "answer": "Yes, we manage consolidated multi-GSTIN filings and ISD/cross-charge compliance across India.",
+          "defaultOpen": false
+        }
+      ],
+      "relatedTitle": "Related Business Services",
+      "relatedServices": [
+        {
+          "label": "Accounting & Bookkeeping →",
+          "route": "/services/accounting-and-bookkeeping"
+        },
+        {
+          "label": "Corporate Taxation →",
+          "route": "/services/corporate-taxation"
+        }
+      ],
+      "enquiry": {
+        "eyebrow": "Enquiry",
+        "title": "Request GST Advisory",
+        "description": "Share your requirement and timeline; our team will respond within one business day.",
+        "namePlaceholder": "Full Name",
+        "emailPlaceholder": "Work Email",
+        "requirementPlaceholder": "Brief requirement details",
+        "submitLabel": "Book GST Consultation",
+        "successMessage": "Thank you. Your enquiry has been recorded and our team will respond within one business day."
+      }
+    },
+    "corporate-taxation": {
+      "slug": "corporate-taxation",
+      "pageTitle": "Corporate Taxation — Chartered Accountants",
+      "hero": {
+        "breadcrumbs": [
+          {
+            "label": "Home",
+            "route": "/"
+          },
+          {
+            "label": "Business Services",
+            "route": "/services"
+          },
+          {
+            "label": "Corporate Taxation"
+          }
+        ],
+        "eyebrow": "Direct Tax Practice",
+        "title": "Corporate Taxation",
+        "description": "Strategic corporate income tax structuring, ITR filing, MAT computation, TDS compliance, and transfer pricing advisory.",
+        "image": {
+          "src": "/assets/images/services/corporate-taxation.jpg",
+          "alt": "Corporate Taxation advisory boardroom"
+        }
+      },
+      "scopeTitle": "Scope of Services",
+      "scopeItems": [
+        {
+          "title": "Corporate ITR Filing",
+          "description": "ITR-6 / ITR-5 preparation, ICDS adjustments, and tax computation."
+        },
+        {
+          "title": "Advance Tax & MAT",
+          "description": "Quarterly advance tax estimates and Section 115BAA/115JB optimization."
+        },
+        {
+          "title": "TDS & Withholding Tax",
+          "description": "Quarterly Form 24Q/26Q/27Q filings and lower deduction certificates."
+        },
+        {
+          "title": "Transfer Pricing & Assessments",
+          "description": "Form 3CEB, benchmarking, and faceless assessment representation."
+        }
+      ],
+      "audienceTitle": "Who Needs This Service",
+      "audienceItems": [
+        {
+          "title": "Domestic Corporates",
+          "description": "Companies optimizing effective tax rates under the Income Tax Act.",
+          "accent": "navy"
+        },
+        {
+          "title": "Cross-Border Entities",
+          "description": "Businesses with inter-company transactions and DTAA considerations.",
+          "accent": "blue"
+        },
+        {
+          "title": "Growing Enterprises",
+          "description": "Firms scaling headcount and vendor payments needing airtight TDS.",
+          "accent": "gold"
+        }
+      ],
+      "processAndDeliverables": {
+        "title": "Process & Deliverables",
+        "processLabel": "Engagement Process",
+        "processSteps": [
+          "Book-to-tax profit reconciliation & allowance review",
+          "Quarterly advance tax & TDS compliance tracking",
+          "Corporate ITR & Form 3CEB preparation",
+          "Assessment & appeal representation if selected"
+        ],
+        "deliverablesLabel": "Key Deliverables",
+        "deliverables": [
+          "Detailed Tax Computation & ITR Acknowledgement",
+          "Quarterly Advance Tax & TDS Filing Statements",
+          "Transfer Pricing Study & Form 3CEB (if applicable)"
+        ]
+      },
+      "faqTitle": "Frequently Asked Questions",
+      "faqs": [
+        {
+          "question": "Should our company opt for Section 115BAA (22% tax rate)?",
+          "answer": "We model your existing MAT credits, depreciation, and deductions to confirm whether 115BAA lowers your multi-year tax outflow.",
+          "defaultOpen": true
+        },
+        {
+          "question": "Do you handle faceless tax assessments?",
+          "answer": "Yes, we draft structured legal and factual submissions for Section 143(2)/142(1) and CIT(A) proceedings.",
+          "defaultOpen": false
+        }
+      ],
+      "relatedTitle": "Related Business Services",
+      "relatedServices": [
+        {
+          "label": "Statutory & Internal Audit →",
+          "route": "/services/statutory-and-internal-audit"
+        },
+        {
+          "label": "Financial & Management Consultancy →",
+          "route": "/services/financial-and-management-consultancy"
+        }
+      ],
+      "enquiry": {
+        "eyebrow": "Enquiry",
+        "title": "Request Tax Advisory",
+        "description": "Share your requirement and timeline; our team will respond within one business day.",
+        "namePlaceholder": "Full Name",
+        "emailPlaceholder": "Work Email",
+        "requirementPlaceholder": "Brief requirement details",
+        "submitLabel": "Book Tax Consultation",
+        "successMessage": "Thank you. Your enquiry has been recorded and our team will respond within one business day."
+      }
+    },
+    "accounting-and-bookkeeping": {
+      "slug": "accounting-and-bookkeeping",
+      "pageTitle": "Accounting & Bookkeeping — Chartered Accountants",
+      "hero": {
+        "breadcrumbs": [
+          {
+            "label": "Home",
+            "route": "/"
+          },
+          {
+            "label": "Business Services",
+            "route": "/services"
+          },
+          {
+            "label": "Accounting & Bookkeeping"
+          }
+        ],
+        "eyebrow": "Finance Operations",
+        "title": "Accounting & Bookkeeping",
+        "description": "Structured monthly ledger close, Ind AS / AS compliant financial statements, MIS reporting, and payroll statutory compliance.",
+        "image": {
+          "src": "/assets/images/services/accounting-and-bookkeeping.jpg",
+          "alt": "Accounting & Bookkeeping advisory boardroom"
+        }
+      },
+      "scopeTitle": "Scope of Services",
+      "scopeItems": [
+        {
+          "title": "Monthly Bookkeeping",
+          "description": "Day-to-day voucher entry, bank/card reconciliations, and AP/AR tracking."
+        },
+        {
+          "title": "Monthly MIS & Close",
+          "description": "P&L, balance sheet, cash flow, and variance commentary by the 10th."
+        },
+        {
+          "title": "Payroll & Statutory",
+          "description": "Salary processing, PF, ESIC, Professional Tax, and Form 16 generation."
+        },
+        {
+          "title": "Audit-Ready Schedules",
+          "description": "Clean fixed asset, prepaid, and accrual schedules year-round."
+        }
+      ],
+      "audienceTitle": "Who Needs This Service",
+      "audienceItems": [
+        {
+          "title": "Startups & Founders",
+          "description": "Teams outsourcing finance ops to focus on product and growth.",
+          "accent": "navy"
+        },
+        {
+          "title": "Mid-Sized Businesses",
+          "description": "Companies needing disciplined monthly close and clean MIS.",
+          "accent": "blue"
+        },
+        {
+          "title": "Global Subsidiaries",
+          "description": "Indian entities reporting monthly packs to overseas parent teams.",
+          "accent": "gold"
+        }
+      ],
+      "processAndDeliverables": {
+        "title": "Process & Deliverables",
+        "processLabel": "Engagement Process",
+        "processSteps": [
+          "Chart of accounts setup & cloud accounting onboarding",
+          "Weekly transaction recording & bank reconciliation",
+          "Month-end close & statutory TDS/GST tie-out",
+          "Monthly MIS review call with leadership"
+        ],
+        "deliverablesLabel": "Key Deliverables",
+        "deliverables": [
+          "Monthly Financial Statements & Cash Flow MIS",
+          "Payroll Registers & PF/ESIC/PT Challans",
+          "Year-End Audit-Ready Trial Balance & Schedules"
+        ]
+      },
+      "faqTitle": "Frequently Asked Questions",
+      "faqs": [
+        {
+          "question": "Which accounting platforms do you work with?",
+          "answer": "We work seamlessly across Zoho Books, TallyPrime, QuickBooks, and Xero.",
+          "defaultOpen": true
+        },
+        {
+          "question": "Is payroll compliance included?",
+          "answer": "Yes, we can bundle monthly payroll, TDS, PF, ESIC, and Professional Tax filings with bookkeeping.",
+          "defaultOpen": false
+        }
+      ],
+      "relatedTitle": "Related Business Services",
+      "relatedServices": [
+        {
+          "label": "GST & Indirect Taxation →",
+          "route": "/services/gst-and-indirect-taxation"
+        },
+        {
+          "label": "Financial & Management Consultancy →",
+          "route": "/services/financial-and-management-consultancy"
+        }
+      ],
+      "enquiry": {
+        "eyebrow": "Enquiry",
+        "title": "Request Finance Ops Scope",
+        "description": "Share your requirement and timeline; our team will respond within one business day.",
+        "namePlaceholder": "Full Name",
+        "emailPlaceholder": "Work Email",
+        "requirementPlaceholder": "Brief requirement details",
+        "submitLabel": "Book Bookkeeping Consultation",
+        "successMessage": "Thank you. Your enquiry has been recorded and our team will respond within one business day."
+      }
+    },
+    "financial-and-management-consultancy": {
+      "slug": "financial-and-management-consultancy",
+      "pageTitle": "Financial & Management Consultancy — Chartered Accountants",
+      "hero": {
+        "breadcrumbs": [
+          {
+            "label": "Home",
+            "route": "/"
+          },
+          {
+            "label": "Business Services",
+            "route": "/services"
+          },
+          {
+            "label": "Financial & Management Consultancy"
+          }
+        ],
+        "eyebrow": "Virtual CFO & Strategy",
+        "title": "Financial & Management Consultancy",
+        "description": "Virtual CFO leadership, working capital optimization, financial modeling, fundraising readiness, and transaction due diligence.",
+        "image": {
+          "src": "/assets/images/services/financial-and-management-consultancy.jpg",
+          "alt": "Financial & Management Consultancy advisory boardroom"
+        }
+      },
+      "scopeTitle": "Scope of Services",
+      "scopeItems": [
+        {
+          "title": "Virtual CFO Advisory",
+          "description": "Board-level financial strategy, budgeting, and unit-economics tracking."
+        },
+        {
+          "title": "Financial Modeling",
+          "description": "3-statement projections, scenario planning, and investor data rooms."
+        },
+        {
+          "title": "Working Capital & Debt",
+          "description": "Cash conversion cycle optimization and bank CMA data preparation."
+        },
+        {
+          "title": "Valuation & Due Diligence",
+          "description": "Financial due diligence and regulatory valuation certifications."
+        }
+      ],
+      "audienceTitle": "Who Needs This Service",
+      "audienceItems": [
+        {
+          "title": "Series A/B Startups",
+          "description": "Ventures preparing financial models and data rooms for investors.",
+          "accent": "navy"
+        },
+        {
+          "title": "Expanding SMEs",
+          "description": "Businesses seeking senior CFO guidance without full-time overhead.",
+          "accent": "blue"
+        },
+        {
+          "title": "M&A Stakeholders",
+          "description": "Buyers and sellers requiring objective financial due diligence.",
+          "accent": "gold"
+        }
+      ],
+      "processAndDeliverables": {
+        "title": "Process & Deliverables",
+        "processLabel": "Engagement Process",
+        "processSteps": [
+          "Diagnostic review of unit economics & cash runway",
+          "Annual operating plan & KPI dashboard design",
+          "Monthly board pack & variance governance",
+          "Transaction or fundraising execution support"
+        ],
+        "deliverablesLabel": "Key Deliverables",
+        "deliverables": [
+          "Dynamic 3-Statement Financial Model",
+          "Monthly Executive CFO Deck & Cash Forecast",
+          "Due Diligence / Valuation Report"
+        ]
+      },
+      "faqTitle": "Frequently Asked Questions",
+      "faqs": [
+        {
+          "question": "How does a Virtual CFO differ from regular accounting?",
+          "answer": "Accounting records historical compliance; Virtual CFO focuses on forward-looking cash flow, margins, capital allocation, and investor readiness.",
+          "defaultOpen": true
+        },
+        {
+          "question": "Can you support bank loan CMA projections?",
+          "answer": "Yes, we prepare bank-ready CMA data, project reports, and term-loan feasibility studies.",
+          "defaultOpen": false
+        }
+      ],
+      "relatedTitle": "Related Business Services",
+      "relatedServices": [
+        {
+          "label": "Corporate Taxation →",
+          "route": "/services/corporate-taxation"
+        },
+        {
+          "label": "Accounting & Bookkeeping →",
+          "route": "/services/accounting-and-bookkeeping"
+        }
+      ],
+      "enquiry": {
+        "eyebrow": "Enquiry",
+        "title": "Request CFO Advisory",
+        "description": "Share your requirement and timeline; our team will respond within one business day.",
+        "namePlaceholder": "Full Name",
+        "emailPlaceholder": "Work Email",
+        "requirementPlaceholder": "Brief requirement details",
+        "submitLabel": "Book CFO Consultation",
+        "successMessage": "Thank you. Your enquiry has been recorded and our team will respond within one business day."
+      }
+    },
+    "income-tax-return-filing": {
+      "slug": "income-tax-return-filing",
+      "pageTitle": "Income Tax Return Filing — Chartered Accountants",
+      "hero": {
+        "breadcrumbs": [
+          {
+            "label": "Home",
+            "route": "/"
+          },
+          {
+            "label": "Individual Services",
+            "route": "/services"
+          },
+          {
+            "label": "Income Tax Return Filing"
+          }
+        ],
+        "eyebrow": "Personal Tax Compliance",
+        "title": "Income Tax Return Filing",
+        "description": "Accurate ITR-1 to ITR-4 preparation, capital gains computation, ESOP/RSU reporting, and foreign asset (Schedule FA) disclosures.",
+        "image": {
+          "src": "/assets/images/services/income-tax-return-filing.jpg",
+          "alt": "Income Tax Return Filing advisory boardroom"
+        }
+      },
+      "scopeTitle": "Scope of Services",
+      "scopeItems": [
+        {
+          "title": "Salaried & Professionals",
+          "description": "ITR-1, ITR-2, and ITR-4 (presumptive 44ADA) accurate filing."
+        },
+        {
+          "title": "Capital Gains & Crypto",
+          "description": "Listed/unlisted shares, mutual funds, property, and VDA schedules."
+        },
+        {
+          "title": "ESOPs & Foreign Assets",
+          "description": "Schedule FA, Form 67 foreign tax credit, and RSU taxation."
+        },
+        {
+          "title": "AIS / TIS Reconciliation",
+          "description": "Complete matching with Form 26AS, AIS, and TIS before submission."
+        }
+      ],
+      "audienceTitle": "Who Needs This Service",
+      "audienceItems": [
+        {
+          "title": "Salaried & Executives",
+          "description": "Professionals with multiple Form 16s, ESOPs, or investment income.",
+          "accent": "navy"
+        },
+        {
+          "title": "Consultants & Freelancers",
+          "description": "Independent professionals optimizing under Section 44ADA.",
+          "accent": "blue"
+        },
+        {
+          "title": "NRIs & Returning Indians",
+          "description": "Non-residents with Indian rental, capital gains, or NRO income.",
+          "accent": "gold"
+        }
+      ],
+      "processAndDeliverables": {
+        "title": "Process & Deliverables",
+        "processLabel": "Engagement Process",
+        "processSteps": [
+          "Form 16, AIS/TIS & broker statement collection",
+          "Old vs. New regime & capital gains computation",
+          "Draft ITR review & tax payable/refund confirmation",
+          "E-filing, e-verification & acknowledgement delivery"
+        ],
+        "deliverablesLabel": "Key Deliverables",
+        "deliverables": [
+          "ITR-V Acknowledgement & JSON/PDF Copy",
+          "Detailed Tax Computation & Capital Gains Summary",
+          "Form 67 Filing (for Foreign Tax Credit)"
+        ]
+      },
+      "faqTitle": "Frequently Asked Questions",
+      "faqs": [
+        {
+          "question": "What if I traded in stocks or mutual funds during the year?",
+          "answer": "We import your broker tax P&L statements to compute short-term and long-term capital gains accurately.",
+          "defaultOpen": true
+        },
+        {
+          "question": "Do I need to disclose foreign ESOPs or RSUs?",
+          "answer": "Yes, resident individuals holding foreign shares/RSUs must disclose them in Schedule FA to avoid Black Money Act penalties.",
+          "defaultOpen": false
+        }
+      ],
+      "relatedTitle": "Related Individual Services",
+      "relatedServices": [
+        {
+          "label": "Tax Planning →",
+          "route": "/services/tax-planning"
+        },
+        {
+          "label": "Tax Notices & Representation →",
+          "route": "/services/tax-notices-and-representation"
+        }
+      ],
+      "enquiry": {
+        "eyebrow": "Enquiry",
+        "title": "Request ITR Filing",
+        "description": "Share your requirement and timeline; our team will respond within one business day.",
+        "namePlaceholder": "Full Name",
+        "emailPlaceholder": "Work Email",
+        "requirementPlaceholder": "Brief requirement details",
+        "submitLabel": "Book ITR Consultation",
+        "successMessage": "Thank you. Your enquiry has been recorded and our team will respond within one business day."
+      }
+    },
+    "tax-planning": {
+      "slug": "tax-planning",
+      "pageTitle": "Tax Planning — Chartered Accountants",
+      "hero": {
+        "breadcrumbs": [
+          {
+            "label": "Home",
+            "route": "/"
+          },
+          {
+            "label": "Individual Services",
+            "route": "/services"
+          },
+          {
+            "label": "Tax Planning"
+          }
+        ],
+        "eyebrow": "Proactive Tax Strategy",
+        "title": "Tax Planning",
+        "description": "Old vs. New tax regime evaluation, Section 54/54EC capital gains exemption structuring, and salary/HUF tax optimization.",
+        "image": {
+          "src": "/assets/images/services/tax-planning.jpg",
+          "alt": "Tax Planning advisory boardroom"
+        }
+      },
+      "scopeTitle": "Scope of Services",
+      "scopeItems": [
+        {
+          "title": "Regime Comparison",
+          "description": "Year-on-year Old vs. New tax regime break-even analysis."
+        },
+        {
+          "title": "Capital Gains Exemptions",
+          "description": "Structuring Section 54, 54F, and 54EC bond reinvestments."
+        },
+        {
+          "title": "Salary & Perquisite Review",
+          "description": "Optimizing NPS, HRA, LTA, and employer allowances."
+        },
+        {
+          "title": "Family & HUF Structuring",
+          "description": "Compliant income splitting, gift deeds, and HUF tax planning."
+        }
+      ],
+      "audienceTitle": "Who Needs This Service",
+      "audienceItems": [
+        {
+          "title": "High-Income Professionals",
+          "description": "Individuals looking to legally minimize annual tax outgo.",
+          "accent": "navy"
+        },
+        {
+          "title": "Property Sellers",
+          "description": "Homeowners planning reinvestments to save LTCG tax.",
+          "accent": "blue"
+        },
+        {
+          "title": "Business Owners",
+          "description": "Promoters balancing salary, dividend, and capital distributions.",
+          "accent": "gold"
+        }
+      ],
+      "processAndDeliverables": {
+        "title": "Process & Deliverables",
+        "processLabel": "Engagement Process",
+        "processSteps": [
+          "Current income, investments & asset review",
+          "Scenario modeling across regimes and exemptions",
+          "Written tax-saving roadmap before financial year-end",
+          "Mid-year review to track execution"
+        ],
+        "deliverablesLabel": "Key Deliverables",
+        "deliverables": [
+          "Personalized Tax Optimization Report",
+          "Capital Gains Reinvestment Timeline",
+          "Advance Tax Payment Schedule"
+        ]
+      },
+      "faqTitle": "Frequently Asked Questions",
+      "faqs": [
+        {
+          "question": "When is the best time for personal tax planning?",
+          "answer": "Ideally between April and December so you have time to adjust salary declarations, investments, and advance tax.",
+          "defaultOpen": true
+        },
+        {
+          "question": "Can I save tax on residential property sale gains?",
+          "answer": "Yes, through Section 54 residential reinvestment, 54EC capital gain bonds, or Capital Gains Account Scheme deposits before the ITR due date.",
+          "defaultOpen": false
+        }
+      ],
+      "relatedTitle": "Related Individual Services",
+      "relatedServices": [
+        {
+          "label": "Income Tax Return Filing →",
+          "route": "/services/income-tax-return-filing"
+        },
+        {
+          "label": "Financial Advisory →",
+          "route": "/services/financial-advisory"
+        }
+      ],
+      "enquiry": {
+        "eyebrow": "Enquiry",
+        "title": "Request Tax Plan",
+        "description": "Share your requirement and timeline; our team will respond within one business day.",
+        "namePlaceholder": "Full Name",
+        "emailPlaceholder": "Work Email",
+        "requirementPlaceholder": "Brief requirement details",
+        "submitLabel": "Book Planning Consultation",
+        "successMessage": "Thank you. Your enquiry has been recorded and our team will respond within one business day."
+      }
+    },
+    "tds-and-tax-compliance": {
+      "slug": "tds-and-tax-compliance",
+      "pageTitle": "TDS & Tax Compliance — Chartered Accountants",
+      "hero": {
+        "breadcrumbs": [
+          {
+            "label": "Home",
+            "route": "/"
+          },
+          {
+            "label": "Individual Services",
+            "route": "/services"
+          },
+          {
+            "label": "TDS & Tax Compliance"
+          }
+        ],
+        "eyebrow": "Withholding & Filings",
+        "title": "TDS & Tax Compliance",
+        "description": "Property purchase Form 26QB, rent TDS Form 26QC, NRI property TDS (Form 27Q), and lower deduction certificates (Form 13).",
+        "image": {
+          "src": "/assets/images/services/tds-and-tax-compliance.jpg",
+          "alt": "TDS & Tax Compliance advisory boardroom"
+        }
+      },
+      "scopeTitle": "Scope of Services",
+      "scopeItems": [
+        {
+          "title": "Property TDS (Form 26QB)",
+          "description": "1% TDS compliance on property purchases above ₹50 lakh."
+        },
+        {
+          "title": "NRI Seller TDS (Form 27Q)",
+          "description": "TAN application, 27Q filing, and Form 16A for NRI property purchases."
+        },
+        {
+          "title": "Lower Deduction (Form 13)",
+          "description": "TRACES application for nil/lower TDS certificates for NRIs."
+        },
+        {
+          "title": "Rent & Contractor TDS",
+          "description": "Form 26QC/26QD filings for individuals paying high rent or contracts."
+        }
+      ],
+      "audienceTitle": "Who Needs This Service",
+      "audienceItems": [
+        {
+          "title": "Property Buyers",
+          "description": "Individuals buying residential or commercial property in India.",
+          "accent": "navy"
+        },
+        {
+          "title": "NRI Property Sellers",
+          "description": "Non-residents seeking lower TDS certificates to avoid excess blocking.",
+          "accent": "blue"
+        },
+        {
+          "title": "High-Rent Tenants",
+          "description": "Individuals paying monthly rent exceeding ₹50,000.",
+          "accent": "gold"
+        }
+      ],
+      "processAndDeliverables": {
+        "title": "Process & Deliverables",
+        "processLabel": "Engagement Process",
+        "processSteps": [
+          "Agreement & PAN/residential status verification",
+          "TDS rate calculation & TAN/TRACES setup",
+          "Challan payment & Form 26QB/27Q filing",
+          "Form 16A / 16B certificate generation"
+        ],
+        "deliverablesLabel": "Key Deliverables",
+        "deliverables": [
+          "Filed Form 26QB / 26QC / 27Q Acknowledgements",
+          "Form 16B / 16A TDS Certificates",
+          "Lower Deduction Certificate (for Form 13 cases)"
+        ]
+      },
+      "faqTitle": "Frequently Asked Questions",
+      "faqs": [
+        {
+          "question": "What is the TDS rate when buying property from an NRI?",
+          "answer": "Unlike resident sellers (1%), purchases from NRIs attract TDS under Section 195 at applicable capital gains/slab rates plus surcharge and cess, unless a Form 13 certificate is obtained.",
+          "defaultOpen": true
+        },
+        {
+          "question": "How soon must Form 26QB be filed?",
+          "answer": "Within 30 days from the end of the month in which TDS is deducted.",
+          "defaultOpen": false
+        }
+      ],
+      "relatedTitle": "Related Individual Services",
+      "relatedServices": [
+        {
+          "label": "Income Tax Return Filing →",
+          "route": "/services/income-tax-return-filing"
+        },
+        {
+          "label": "Other Individual CA Services →",
+          "route": "/services/other-individual-ca-services"
+        }
+      ],
+      "enquiry": {
+        "eyebrow": "Enquiry",
+        "title": "Request TDS Support",
+        "description": "Share your requirement and timeline; our team will respond within one business day.",
+        "namePlaceholder": "Full Name",
+        "emailPlaceholder": "Work Email",
+        "requirementPlaceholder": "Brief requirement details",
+        "submitLabel": "Book TDS Consultation",
+        "successMessage": "Thank you. Your enquiry has been recorded and our team will respond within one business day."
+      }
+    },
+    "financial-advisory": {
+      "slug": "financial-advisory",
+      "pageTitle": "Financial Advisory — Chartered Accountants",
+      "hero": {
+        "breadcrumbs": [
+          {
+            "label": "Home",
+            "route": "/"
+          },
+          {
+            "label": "Individual Services",
+            "route": "/services"
+          },
+          {
+            "label": "Financial Advisory"
+          }
+        ],
+        "eyebrow": "Personal Wealth & Compliance",
+        "title": "Financial Advisory",
+        "description": "Personal cash-flow structuring, retirement & goal-based tax efficiency, and long-term statutory compliance readiness.",
+        "image": {
+          "src": "/assets/images/hero-boardroom.jpg",
+          "alt": "Financial Advisory advisory boardroom"
+        }
+      },
+      "scopeTitle": "Scope of Services",
+      "scopeItems": [
+        {
+          "title": "Cash-Flow Structuring",
+          "description": "Organizing personal income streams, debt, and liquidity buffers."
+        },
+        {
+          "title": "Tax-Efficient Asset Mix",
+          "description": "Aligning debt, equity, and real estate holding periods with tax rules."
+        },
+        {
+          "title": "Succession & Documentation",
+          "description": "Asset inventory, nomination hygiene, and family wealth records."
+        },
+        {
+          "title": "NRI Repatriation Planning",
+          "description": "Compliant NRO-to-NRE transfers and FEMA advisory."
+        }
+      ],
+      "audienceTitle": "Who Needs This Service",
+      "audienceItems": [
+        {
+          "title": "CXOs & Founders",
+          "description": "Leaders managing concentrated equity, bonuses, and liquidity events.",
+          "accent": "navy"
+        },
+        {
+          "title": "Medical & Legal Pros",
+          "description": "Practitioners building structured personal balance sheets.",
+          "accent": "blue"
+        },
+        {
+          "title": "Global Indians",
+          "description": "Families managing cross-border assets and repatriation.",
+          "accent": "gold"
+        }
+      ],
+      "processAndDeliverables": {
+        "title": "Process & Deliverables",
+        "processLabel": "Engagement Process",
+        "processSteps": [
+          "Personal balance sheet & cash-flow discovery",
+          "Tax-efficiency & liquidity gap analysis",
+          "Structured advisory blueprint",
+          "Annual review & compliance check-in"
+        ],
+        "deliverablesLabel": "Key Deliverables",
+        "deliverables": [
+          "Personal Balance Sheet & Cash-Flow Map",
+          "Tax-Adjusted Asset Allocation Summary",
+          "Annual Compliance & Documentation Checklist"
+        ]
+      },
+      "faqTitle": "Frequently Asked Questions",
+      "faqs": [
+        {
+          "question": "Do you sell financial products or commissions?",
+          "answer": "No, our advisory is strictly fee-only and focused on tax-efficient structuring and statutory compliance.",
+          "defaultOpen": true
+        },
+        {
+          "question": "Can you help with NRO to NRE repatriation?",
+          "answer": "Yes, we handle the full advisory and Form 15CA/15CB certification for compliant repatriation.",
+          "defaultOpen": false
+        }
+      ],
+      "relatedTitle": "Related Individual Services",
+      "relatedServices": [
+        {
+          "label": "Tax Planning →",
+          "route": "/services/tax-planning"
+        },
+        {
+          "label": "Other Individual CA Services →",
+          "route": "/services/other-individual-ca-services"
+        }
+      ],
+      "enquiry": {
+        "eyebrow": "Enquiry",
+        "title": "Request Financial Advisory",
+        "description": "Share your requirement and timeline; our team will respond within one business day.",
+        "namePlaceholder": "Full Name",
+        "emailPlaceholder": "Work Email",
+        "requirementPlaceholder": "Brief requirement details",
+        "submitLabel": "Book Advisory Session",
+        "successMessage": "Thank you. Your enquiry has been recorded and our team will respond within one business day."
+      }
+    },
+    "tax-notices-and-representation": {
+      "slug": "tax-notices-and-representation",
+      "pageTitle": "Tax Notices & Representation — Chartered Accountants",
+      "hero": {
+        "breadcrumbs": [
+          {
+            "label": "Home",
+            "route": "/"
+          },
+          {
+            "label": "Individual Services",
+            "route": "/services"
+          },
+          {
+            "label": "Tax Notices & Representation"
+          }
+        ],
+        "eyebrow": "Assessment & Appeals",
+        "title": "Tax Notices & Representation",
+        "description": "Structured responses to Section 143(1) intimations, Section 148 reassessment notices, defective returns, and faceless assessments.",
+        "image": {
+          "src": "/assets/images/services/tax-notices-and-representation.jpg",
+          "alt": "Tax Notices & Representation advisory boardroom"
+        }
+      },
+      "scopeTitle": "Scope of Services",
+      "scopeItems": [
+        {
+          "title": "143(1) & 139(9) Notices",
+          "description": "Rectification of demand, TDS mismatch, and defective return notices."
+        },
+        {
+          "title": "Scrutiny & Reassessment",
+          "description": "Drafting submissions for Section 143(2), 142(1), and 148/148A."
+        },
+        {
+          "title": "High-Value Transaction",
+          "description": "Clarifying AIS/Insight portal flags on property or cash deposits."
+        },
+        {
+          "title": "CIT(A) Appeals",
+          "description": "Preparation of Form 35, Statement of Facts, and Grounds of Appeal."
+        }
+      ],
+      "audienceTitle": "Who Needs This Service",
+      "audienceItems": [
+        {
+          "title": "Individuals with Demands",
+          "description": "Taxpayers receiving unexpected tax demand or refund adjustments.",
+          "accent": "navy"
+        },
+        {
+          "title": "Scrutiny Cases",
+          "description": "Assessees selected for faceless scrutiny or reassessment.",
+          "accent": "blue"
+        },
+        {
+          "title": "Property & Market Traders",
+          "description": "Individuals flagged for high-value capital or F&O transactions.",
+          "accent": "gold"
+        }
+      ],
+      "processAndDeliverables": {
+        "title": "Process & Deliverables",
+        "processLabel": "Engagement Process",
+        "processSteps": [
+          "Notice & e-Proceedings portal review",
+          "Supporting document & bank trail compilation",
+          "Legal & factual reply drafting",
+          "Online submission & follow-up until closure"
+        ],
+        "deliverablesLabel": "Key Deliverables",
+        "deliverables": [
+          "Filed Response & e-Proceedings Acknowledgement",
+          "Reconciliation & Legal Submission Pack",
+          "Rectification / Appeal Filing Receipt"
+        ]
+      },
+      "faqTitle": "Frequently Asked Questions",
+      "faqs": [
+        {
+          "question": "What should I do immediately after receiving an income tax notice?",
+          "answer": "Share the notice PDF and avoid rushing an unverified reply; check the response due date and reconcile it with your filed ITR and AIS.",
+          "defaultOpen": true
+        },
+        {
+          "question": "Can you represent me without physical visits?",
+          "answer": "Yes, under the Faceless Assessment regime, all submissions and hearings are handled digitally on the Income Tax portal.",
+          "defaultOpen": false
+        }
+      ],
+      "relatedTitle": "Related Individual Services",
+      "relatedServices": [
+        {
+          "label": "Income Tax Return Filing →",
+          "route": "/services/income-tax-return-filing"
+        },
+        {
+          "label": "Tax Planning →",
+          "route": "/services/tax-planning"
+        }
+      ],
+      "enquiry": {
+        "eyebrow": "Enquiry",
+        "title": "Request Notice Review",
+        "description": "Share your requirement and timeline; our team will respond within one business day.",
+        "namePlaceholder": "Full Name",
+        "emailPlaceholder": "Work Email",
+        "requirementPlaceholder": "Brief requirement details",
+        "submitLabel": "Book Notice Consultation",
+        "successMessage": "Thank you. Your enquiry has been recorded and our team will respond within one business day."
+      }
+    },
+    "other-individual-ca-services": {
+      "slug": "other-individual-ca-services",
+      "pageTitle": "Other Individual CA Services — Chartered Accountants",
+      "hero": {
+        "breadcrumbs": [
+          {
+            "label": "Home",
+            "route": "/"
+          },
+          {
+            "label": "Individual Services",
+            "route": "/services"
+          },
+          {
+            "label": "Other Individual CA Services"
+          }
+        ],
+        "eyebrow": "Certifications & Advisory",
+        "title": "Other Individual CA Services",
+        "description": "Form 15CA/15CB foreign remittance certifications, Net Worth certificates for visas, HUF formation, and capital gains accounts.",
+        "image": {
+          "src": "/assets/images/hero-boardroom.jpg",
+          "alt": "Other Individual CA Services advisory boardroom"
+        }
+      },
+      "scopeTitle": "Scope of Services",
+      "scopeItems": [
+        {
+          "title": "Form 15CA & 15CB",
+          "description": "CA certification for overseas remittances, tuition, and NRO transfers."
+        },
+        {
+          "title": "Net Worth Certificates",
+          "description": "UDIN-verified net worth statements for visa, immigration, or bank loans."
+        },
+        {
+          "title": "HUF Formation & PAN",
+          "description": "HUF deed drafting, PAN application, and bank account setup."
+        },
+        {
+          "title": "Capital Gains & Visa Docs",
+          "description": "CA-certified income summaries and financial sponsorship letters."
+        }
+      ],
+      "audienceTitle": "Who Needs This Service",
+      "audienceItems": [
+        {
+          "title": "Visa & Immigration",
+          "description": "Applicants needing UDIN-certified net worth and income certificates.",
+          "accent": "navy"
+        },
+        {
+          "title": "NRIs & Families",
+          "description": "Individuals remitting funds abroad requiring Form 15CB.",
+          "accent": "blue"
+        },
+        {
+          "title": "HUF Planners",
+          "description": "Families creating a separate Hindu Undivided Family tax entity.",
+          "accent": "gold"
+        }
+      ],
+      "processAndDeliverables": {
+        "title": "Process & Deliverables",
+        "processLabel": "Engagement Process",
+        "processSteps": [
+          "Requirement & purpose verification (bank/embassy)",
+          "Asset, valuation & source-of-funds review",
+          "Certificate / Form 15CB preparation",
+          "UDIN generation & signed PDF/hardcopy delivery"
+        ],
+        "deliverablesLabel": "Key Deliverables",
+        "deliverables": [
+          "UDIN-Verified CA Certificate",
+          "Filed Form 15CA & 15CB Acknowledgements",
+          "HUF Deed & PAN Card (for HUF setup)"
+        ]
+      },
+      "faqTitle": "Frequently Asked Questions",
+      "faqs": [
+        {
+          "question": "How fast can Form 15CB or a Net Worth certificate be issued?",
+          "answer": "Typically within 24 to 48 hours once supporting bank statements and asset proofs are verified.",
+          "defaultOpen": true
+        },
+        {
+          "question": "Are all certificates UDIN-verified?",
+          "answer": "Yes, every certificate issued by our Chartered Accountants carries a valid ICAI UDIN.",
+          "defaultOpen": false
+        }
+      ],
+      "relatedTitle": "Related Individual Services",
+      "relatedServices": [
+        {
+          "label": "TDS & Tax Compliance →",
+          "route": "/services/tds-and-tax-compliance"
+        },
+        {
+          "label": "Financial Advisory →",
+          "route": "/services/financial-advisory"
+        }
+      ],
+      "enquiry": {
+        "eyebrow": "Enquiry",
+        "title": "Request Certification",
+        "description": "Share your requirement and timeline; our team will respond within one business day.",
+        "namePlaceholder": "Full Name",
+        "emailPlaceholder": "Work Email",
+        "requirementPlaceholder": "Brief requirement details",
+        "submitLabel": "Book CA Certification",
+        "successMessage": "Thank you. Your enquiry has been recorded and our team will respond within one business day."
+      }
+    }
+  }
+}
