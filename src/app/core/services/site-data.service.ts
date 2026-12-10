@@ -12,7 +12,7 @@ import { SiteData } from '../models/site-data.model';
 })
 export class SiteDataService {
   private readonly http = inject(HttpClient);
-  private readonly dataUrl = '/assets/data/site-data.json';
+  private readonly dataUrl = 'assets/data/site-data.json';
 
   private readonly siteData$: Observable<SiteData> = this.http
     .get<SiteData>(this.dataUrl)
