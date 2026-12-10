@@ -128,7 +128,7 @@
       }
     ],
     "image": {
-      "src": "/assets/images/hero-boardroom.jpg",
+      "src": "assets/images/hero-boardroom.jpg",
       "alt": "Modern executive financial advisory boardroom"
     }
   },
@@ -445,7 +445,7 @@
       "headline": "Advisory & Compliance Practice",
       "description": "Structured Chartered Accountancy services designed separately for corporate entities and individual taxpayers across India.",
       "image": {
-        "src": "/assets/images/hero-boardroom.jpg",
+        "src": "assets/images/hero-boardroom.jpg",
         "alt": "Executive advisory boardroom"
       }
     },
@@ -593,7 +593,7 @@
         "title": "Statutory & Internal Audit",
         "description": "Independent financial statement audits, internal control evaluations, and statutory tax audit engagements conducted under Indian accounting standards.",
         "image": {
-          "src": "/assets/images/services/statutory-and-internal-audit.jpg",
+          "src": "assets/images/services/statutory-and-internal-audit.jpg",
           "alt": "Executive audit review boardroom"
         }
       },
@@ -706,7 +706,7 @@
         "title": "Startup Registration",
         "description": "End-to-end entity structuring, MCA incorporation, DPIIT startup recognition, and initial statutory tax registrations for new ventures.",
         "image": {
-          "src": "/assets/images/services/startup-registration.jpg",
+          "src": "assets/images/services/startup-registration.jpg",
           "alt": "Startup Registration advisory boardroom"
         }
       },
@@ -819,7 +819,7 @@
         "title": "Company & LLP Compliance",
         "description": "Annual ROC filings, statutory registers, board minutes, and secretarial compliance to keep your entity in good standing.",
         "image": {
-          "src": "/assets/images/services/company-llp-compliance.jpg",
+          "src": "assets/images/services/company-llp-compliance.jpg",
           "alt": "Company & LLP Compliance advisory boardroom"
         }
       },
@@ -932,7 +932,7 @@
         "title": "GST & Indirect Taxation",
         "description": "Monthly GSTR filings, GSTR-2B ITC reconciliation, annual returns, LUTs, and GST departmental notice representation.",
         "image": {
-          "src": "/assets/images/services/gst-and-indirect-taxation.jpg",
+          "src": "assets/images/services/gst-and-indirect-taxation.jpg",
           "alt": "GST & Indirect Taxation advisory boardroom"
         }
       },
@@ -1045,7 +1045,7 @@
         "title": "Corporate Taxation",
         "description": "Strategic corporate income tax structuring, ITR filing, MAT computation, TDS compliance, and transfer pricing advisory.",
         "image": {
-          "src": "/assets/images/services/corporate-taxation.jpg",
+          "src": "assets/images/services/corporate-taxation.jpg",
           "alt": "Corporate Taxation advisory boardroom"
         }
       },
@@ -1158,7 +1158,7 @@
         "title": "Accounting & Bookkeeping",
         "description": "Structured monthly ledger close, Ind AS / AS compliant financial statements, MIS reporting, and payroll statutory compliance.",
         "image": {
-          "src": "/assets/images/services/accounting-and-bookkeeping.jpg",
+          "src": "assets/images/services/accounting-and-bookkeeping.jpg",
           "alt": "Accounting & Bookkeeping advisory boardroom"
         }
       },
@@ -1271,7 +1271,7 @@
         "title": "Financial & Management Consultancy",
         "description": "Virtual CFO leadership, working capital optimization, financial modeling, fundraising readiness, and transaction due diligence.",
         "image": {
-          "src": "/assets/images/services/financial-and-management-consultancy.jpg",
+          "src": "assets/images/services/financial-and-management-consultancy.jpg",
           "alt": "Financial & Management Consultancy advisory boardroom"
         }
       },
@@ -1384,7 +1384,7 @@
         "title": "Income Tax Return Filing",
         "description": "Accurate ITR-1 to ITR-4 preparation, capital gains computation, ESOP/RSU reporting, and foreign asset (Schedule FA) disclosures.",
         "image": {
-          "src": "/assets/images/services/income-tax-return-filing.jpg",
+          "src": "assets/images/services/income-tax-return-filing.jpg",
           "alt": "Income Tax Return Filing advisory boardroom"
         }
       },
@@ -1497,7 +1497,7 @@
         "title": "Tax Planning",
         "description": "Old vs. New tax regime evaluation, Section 54/54EC capital gains exemption structuring, and salary/HUF tax optimization.",
         "image": {
-          "src": "/assets/images/services/tax-planning.jpg",
+          "src": "assets/images/services/tax-planning.jpg",
           "alt": "Tax Planning advisory boardroom"
         }
       },
@@ -1610,7 +1610,7 @@
         "title": "TDS & Tax Compliance",
         "description": "Property purchase Form 26QB, rent TDS Form 26QC, NRI property TDS (Form 27Q), and lower deduction certificates (Form 13).",
         "image": {
-          "src": "/assets/images/services/tds-and-tax-compliance.jpg",
+          "src": "assets/images/services/tds-and-tax-compliance.jpg",
           "alt": "TDS & Tax Compliance advisory boardroom"
         }
       },
@@ -1723,7 +1723,7 @@
         "title": "Financial Advisory",
         "description": "Personal cash-flow structuring, retirement & goal-based tax efficiency, and long-term statutory compliance readiness.",
         "image": {
-          "src": "/assets/images/hero-boardroom.jpg",
+          "src": "assets/images/hero-boardroom.jpg",
           "alt": "Financial Advisory advisory boardroom"
         }
       },
@@ -1836,7 +1836,7 @@
         "title": "Tax Notices & Representation",
         "description": "Structured responses to Section 143(1) intimations, Section 148 reassessment notices, defective returns, and faceless assessments.",
         "image": {
-          "src": "/assets/images/services/tax-notices-and-representation.jpg",
+          "src": "assets/images/services/tax-notices-and-representation.jpg",
           "alt": "Tax Notices & Representation advisory boardroom"
         }
       },
@@ -1949,7 +1949,7 @@
         "title": "Other Individual CA Services",
         "description": "Form 15CA/15CB foreign remittance certifications, Net Worth certificates for visas, HUF formation, and capital gains accounts.",
         "image": {
-          "src": "/assets/images/hero-boardroom.jpg",
+          "src": "assets/images/hero-boardroom.jpg",
           "alt": "Other Individual CA Services advisory boardroom"
         }
       },
